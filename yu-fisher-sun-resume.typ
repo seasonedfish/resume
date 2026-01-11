@@ -50,9 +50,9 @@
 
 = Experience
 *Full-stack Software Engineer*, Rinse --- Remote #h(1fr) July 2025 -- Present
-- Implemented new screen in mobile app using React Native to allow customers to select their laundry pickup time
-- Built system for automatically canonicalizing customer addresses during bulk import using Django, Celery, and the Google Geocoding API, significantly reducing time to add new B2B clients
-- Developed website improvements using Django, React, and BEM CSS, improving UX and conversion
+- Built automated address canonicalization pipeline using Django, Celery, and the Google Geocoding API, speeding up B2B client onboarding by eliminating manual address cleanup
+- Implemented new scheduling screen with React Native, allowing customers to select laundry pickup times
+- Developed frontend website improvements using Django, React, and BEM CSS, improving usability of core pages
 
 *Frontend Software Engineer Intern*, Schneider Electric --- Andover, MA #h(1fr) June 2024 -- Aug 2024
 - Introduced UX improvements to web app using Angular and TypeScript, significantly improving ease-of-use
