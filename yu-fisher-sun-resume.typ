@@ -49,6 +49,11 @@
 \ *Technologies*: React, Angular, Next.js, Redux, Jest, DevTools, Nx, Node.js, Linux, AWS, Jenkins, Docker, Git, Figma
 
 = Experience
+*Full-stack Software Engineer*, Rinse --- Remote #h(1fr) July 2025 -- Present
+- Implemented new screen in mobile app using React Native to allow customers to select their laundry pickup time
+- Built system for automatically canonicalizing customer addresses during bulk import using Django, Celery, and the Google Geocoding API, significantly reducing time to add new B2B clients
+- Developed website improvements using Django, React, and BEM CSS, improving UX and conversion
+
 *Frontend Software Engineer Intern*, Schneider Electric --- Andover, MA #h(1fr) June 2024 -- Aug 2024
 - Introduced UX improvements to web app using Angular and TypeScript, significantly improving ease-of-use
 - Developed dynamic UI components with Tailwind for styling and NGXS for Redux-pattern state management
@@ -74,13 +79,6 @@
 - Implemented database and REST-like API with MySQL and Prisma, allowing for efficient data management
 - Developed React components with Chakra UI and Tailwind CSS to create user-friendly interfaces
 - Practiced Agile development by continually seeking user feedback and improving features through sprints
-
-*Voting App* --- Go, Chi, MongoDB Atlas, MongoDB Go Driver
-#h(1fr) #link("https://github.com/seasonedfish/suelections")[github.com/seasonedfish/suelections]
-- Built web app in which users can read about and vote for Student Union candidates
-- Developed REST-like API and routing logic using Go and Chi, resulting in fast server performance
-- Deployed database on MongoDB Atlas, wrote backend that updates it using MongoDB Go Driver
-- Implemented MVC design pattern with distinct model and controller components, simplifying code organization
 
 *HDN* --- Rust, Nix, Home Manager, CLIs, Linux
 #h(1fr) #link("https://github.com/seasonedfish/hdn")[github.com/seasonedfish/hdn]
