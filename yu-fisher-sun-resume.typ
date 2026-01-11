@@ -46,13 +46,13 @@
 
 = Skills
 *Languages*: TypeScript, JavaScript, HTML, CSS, Python, Java, SQL, Go, Rust
-\ *Technologies*: React, Angular, Next.js, Redux, Jest, DevTools, Nx, Node.js, Linux, AWS, Jenkins, Docker, Git, Figma
+\ *Technologies*: React, Angular, Next.js, Redux, Jest, DevTools, Node.js, Django, Linux, AWS, Docker, Git, Figma
 
 = Experience
 *Full-stack Software Engineer*, Rinse --- Remote #h(1fr) July 2025 -- Present
 - Built automated address canonicalization pipeline using Django, Celery, and the Google Geocoding API, speeding up B2B client onboarding by eliminating manual address cleanup
-- Implemented new scheduling screen with React Native, allowing customers to select laundry pickup times
-- Developed frontend website improvements using Django, React, and BEM CSS, improving usability of core pages
+- Implemented scheduling screen with React Native, allowing customers to select laundry pickup times
+- Developed website improvements using React and BEM CSS, improving polish and usability of core pages
 
 *Frontend Software Engineer Intern*, Schneider Electric --- Andover, MA #h(1fr) June 2024 -- Aug 2024
 - Introduced UX improvements to web app using Angular and TypeScript, significantly improving ease-of-use
