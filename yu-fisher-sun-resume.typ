@@ -8,7 +8,7 @@
 
 #set text(
 	size: 10.3pt,
-	font: "Charis SIL"
+	font: "Charis"
 )
 
 #set par(
