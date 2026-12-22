@@ -50,9 +50,11 @@
 
 = Experience
 *Full-stack Software Engineer*, Rinse --- Remote #h(1fr) July 2025 -- Present
-- Built automated address canonicalization pipeline using Django, Celery, and the Google Geocoding API, speeding up B2B client onboarding by eliminating manual address cleanup
-- Implemented scheduling screen with React Native, allowing customers to select laundry pickup times
-- Developed website improvements using React and BEM CSS, improving polish and usability of core pages
+- Implemented new backend and frontend for rescheduling orders using Django and React, raising conversion by 11%
+- Built scroll-driven landing page working closely with Design and Product, increasing user interaction by 9.6x
+- Led 2 projects from start to finish, managing timelines and communicating with stakeholders
+- Developed automated address canonicalization pipeline using Django, Celery, and the Google Geocoding API, speeding up B2B client onboarding by eliminating manual address cleanup
+- Mentored junior engineers in software engineering practices and code quality, increasing team knowledge
 
 *Frontend Software Engineer Intern*, Schneider Electric --- Andover, MA #h(1fr) June 2024 -- Aug 2024
 - Introduced UX improvements to web app using Angular and TypeScript, significantly improving ease-of-use
@@ -70,7 +72,6 @@
 
 *Research Assistant (Software)*, UMass Chan Medical School --- Remote #h(1fr) July 2020 -- Sept 2020
 - Developed Python module to standardize information from several electronic health record dataset formats using vectorized Pandas functions, providing data for deep learning-based stroke etiology classification system
-- Implemented integration testing with Pytest and established continuous integration (CI) with GitHub Actions, ensuring correctness of data processing across updates
 
 = Projects
 *Beatbuff* --- TypeScript, Next.js, React, Prisma, MySQL, Tailwind CSS
