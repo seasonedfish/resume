@@ -46,7 +46,7 @@
 
 = Skills
 *Languages*: TypeScript, JavaScript, HTML, CSS, Python, Java, SQL, Go, Rust
-\ *Technologies*: React, Angular, Next.js, Redux, Jest, DevTools, Node.js, Django, Linux, AWS, Docker, Git, Figma
+\ *Technologies*: React, Next.js, Redux, Jest, DevTools, Node.js, Django, Celery, Linux, AWS, Docker, Git, Figma
 
 = Experience
 *Full-stack Software Engineer*, Rinse --- Remote #h(1fr) July 2025 -- Present
