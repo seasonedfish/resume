@@ -52,9 +52,9 @@
 *Full-stack Software Engineer*, Rinse --- Remote #h(1fr) July 2025 -- Present
 - Implemented new backend and frontend for rescheduling orders using Django and React, raising conversion by 11%
 - Built scroll-driven landing page working closely with Design and Product, increasing user interaction by 9.6x
-- Led 2 projects from start to finish, managing timelines and communicating with stakeholders
-- Developed automated address canonicalization pipeline using Django, Celery, and the Google Geocoding API, speeding up B2B client onboarding by eliminating manual address cleanup
-- Mentored junior engineers in software engineering practices and code quality, increasing team knowledge
+- Led 2 full-stack projects from start to finish: met with stakeholders to uncover hidden complexity, weighed costs of technical decisions to balance scope and implementation time, and enabled other engineers to contribute in parallel
+- Developed address canonicalization pipeline, speeding up B2B client onboarding by eliminating manual cleanup
+- Reviewed code and provided feedback in maintainability, API design, and accessibility, upholding codebase quality
 
 *Frontend Software Engineer Intern*, Schneider Electric --- Andover, MA #h(1fr) June 2024 -- Aug 2024
 - Introduced UX improvements to web app using Angular and TypeScript, significantly improving ease-of-use
